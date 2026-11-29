@@ -41,3 +41,19 @@ feed_icon = true
 long_date_format = "dd MMMM y"
 remote_repository_url = "https://github.com/tienshaoku/tienshaoku.github.io"
 show_remote_source = true
+
+[extra.giscus]
+enabled_for_all_posts = true
+automatic_loading = true
+repo = "tienshaoku/tienshaoku.github.io"
+repo_id = "R_kgDOWAoa9A"
+category = "Announcements"
+category_id = "DIC_kwDOWAoa9M4DMQ49"
+mapping = "pathname"
+strict_title_matching = 0
+enable_reactions = 1
+comment_box_above_comments = false
+light_theme = "noborder_light"
+dark_theme = "noborder_dark"
+lang = ""
+lazy_loading = true
