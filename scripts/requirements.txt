@@ -1,0 +1,6 @@
+beautifulsoup4
+markdownify
+requests
+unidecode
+markdown-it-py
+pillow
