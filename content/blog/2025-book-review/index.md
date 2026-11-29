@@ -5,10 +5,6 @@ description = "The God Equation, Scythe, Kim Ji-young, Main Street Millionaire, 
 
 [taxonomies]
 tags = ["Books", "Book Review", "Year In Review", "Reading", "Readinglist"]
-
-[extra]
-medium_id = "8ae3c9367324"
-medium_url = "https://medium.com/@tienshaoku/2025-reading-list-science-socialism-fiction-and-entrepreneurship-8ae3c9367324"
 +++
 ### [*The God Equation*](https://www.goodreads.com/book/show/54614037-the-god-equation), [Scythe](https://www.goodreads.com/book/show/28954189-scythe?from_search=true&from_srp=true&qid=wfbGKcu4Ax&rank=1), [*Kim Ji-young*](https://www.goodreads.com/book/show/46041199-kim-jiyoung-born-1982)*,* [*Main Street Millionaire*](https://www.goodreads.com/book/show/209455833-main-street-millionaire), [The Hunger Games Trilogy](https://www.goodreads.com/book/show/7938275-the-hunger-games-trilogy-boxset), [*Middle England*](https://www.goodreads.com/book/show/40175320-middle-england), [Viking Economics](https://www.goodreads.com/book/show/27774366-viking-economics), [*How to Give Up Plastic*](https://www.goodreads.com/book/show/43402176-how-to-give-up-plastic), [*Murtagh*](https://www.goodreads.com/book/show/123206298-murtagh)
 
@@ -31,7 +27,7 @@ tl;dr
 
 ## tl;dr
 
-The decision to include a tl;dr section in my [last yearly book review](https://medium.com/@tienshaoku/2024-%E4%B8%8B%E5%8D%8A%E5%B9%B4%E6%9B%B8%E5%96%AE-%E7%A4%BE%E6%9C%83%E8%AD%B0%E9%A1%8C-%E5%95%86%E5%AD%B8-%E4%BA%BA%E9%A1%9E%E6%83%85%E6%84%9B-%E5%81%A5%E5%BA%B7-5d8299ff7067) proved helpful. To take it further, I’ve added a recommendation tier this time:
+The decision to include a tl;dr section in my [last yearly book review](@/blog/2024-second-book-review/index.md) proved helpful. To take it further, I’ve added a recommendation tier this time:
 
 - Physics concepts in [*The God Equation*](https://www.goodreads.com/book/show/54614037-the-god-equation) are mostly easy to grasp, and my long-dormant passion for physics and astronomy was reawakened ★★★
 - [*Scythe, Arc of a Scythe #1*](https://www.goodreads.com/book/show/28954189-scythe?from_search=true&from_srp=true&qid=wfbGKcu4Ax&rank=1) not only raises important questions about death and a possible AI-driven near future, but also delivers a thoroughly enjoyable plot ★★★

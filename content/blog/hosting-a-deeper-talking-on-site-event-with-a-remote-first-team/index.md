@@ -5,10 +5,6 @@ description = "And we all had a great time exchanging thoughts and chatting with
 
 [taxonomies]
 tags = ["Teamwork", "Team Building", "Onsite", "Remote Working", "Crypto"]
-
-[extra]
-medium_id = "b288e1b30d63"
-medium_url = "https://medium.com/@tienshaoku/hosting-a-deeper-talking-on-site-event-with-a-remote-first-team-b288e1b30d63"
 +++
 ### *And we all had a great time exchanging thoughts and chatting with each other :)*
 

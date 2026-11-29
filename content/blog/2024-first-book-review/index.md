@@ -5,10 +5,6 @@ description = "洋風和魂、我有一個關於不倫的，小問題、你不�
 
 [taxonomies]
 tags = ["書單", "書評", "年度回顧", "藝術", "小說"]
-
-[extra]
-medium_id = "7f84ca2ae3c2"
-medium_url = "https://medium.com/@tienshaoku/2024-%E4%B8%8A%E5%8D%8A%E5%B9%B4%E6%9B%B8%E5%96%AE-%E8%97%9D%E8%A1%93-%E5%89%B5%E6%84%8F%E8%88%87%E5%89%B5%E6%A5%AD-%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96-%E5%B0%8F%E8%AA%AA-%E7%94%9F%E7%94%A2%E5%8A%9B-%E5%A4%A7%E8%87%AA%E7%84%B6-7f84ca2ae3c2"
 +++
 ### [洋風和魂](https://www.books.com.tw/products/0010948079)、[我有一個關於不倫的，小問題](https://www.books.com.tw/products/0010954702)、[你不可不知道的300幅名畫及其畫家與畫派](https://www.books.com.tw/products/0010709639)、[游牧人生](https://www.books.com.tw/products/0010837386)、[做工的人](https://www.books.com.tw/products/0010743407)、[海洋台灣](https://www.books.com.tw/products/0010848620)、[底層邏輯](https://www.books.com.tw/products/0010919211)、[世界就是這樣結束的](https://www.books.com.tw/products/0010624465)、[Deep Work 深度工作力](https://www.books.com.tw/products/0010906940)、[真希望我20歲就懂的事](https://www.books.com.tw/products/0010930542)、[生時間](https://www.books.com.tw/products/0010841567)、[麻瓜通靈日記](https://www.books.com.tw/products/0010963733)、[打造第二大腦](https://www.books.com.tw/products/0010948656)
 
@@ -106,7 +102,7 @@ medium_url = "https://medium.com/@tienshaoku/2024-%E4%B8%8A%E5%8D%8A%E5%B9%B4%E6
 
 - 微軟有一家供應商負責提供員工午晚餐，無論怎麼改進，品質始終差強人意。因此微軟引入第二家餐點供應商，若有一家評價一直很差，則半年淘汰一次。關鍵在於只有一家供應商時，它不會有危機意識，所以得透過引入競爭關係來解決
 
-此外，我也十分認同作者對於管理的看法「管理就是最大限度地激發他人的善意。因此，依照業績、KPI 給獎金不好，因為腦子天天想著錢的人，是幹不出漂亮事的，他們只會關注獲得獎金的規則，不去管團隊合作等不能直接幫助獎金的事情」。這短短一語便道盡了[許多金融機構的問題、某種程度上 2008 金融海嘯產生的原因，即「獎勵機制錯誤」](https://tienshaoku.medium.com/2022-%E4%B8%8A%E5%8D%8A%E5%B9%B4%E6%9B%B8%E5%96%AE-c65e2546be46#f09b)
+此外，我也十分認同作者對於管理的看法「管理就是最大限度地激發他人的善意。因此，依照業績、KPI 給獎金不好，因為腦子天天想著錢的人，是幹不出漂亮事的，他們只會關注獲得獎金的規則，不去管團隊合作等不能直接幫助獎金的事情」。這短短一語便道盡了[許多金融機構的問題、某種程度上 2008 金融海嘯產生的原因，即「獎勵機制錯誤」](@/blog/2022-first-book-review/index.md)
 
 雖然我們都知道現實是殘酷的，多數公司仍然會依照業績來給獎金，但我們還是能看看作者訪問到的一間公司如何實踐這一理想：有一家顧問諮詢公司，員工分為六個等級，每級薪水約差一倍；分紅是全部人平分，因為每個人都有各自貢獻比較多的時候；沒有 KPI，但會進行橫向與縱向（匿名）的互相考核，考核不通過當然還是會被資遣
 

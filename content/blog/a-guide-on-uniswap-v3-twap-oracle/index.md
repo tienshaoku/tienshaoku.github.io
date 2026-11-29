@@ -5,10 +5,6 @@ description = "Implementation, code tracing and an explanation for the minor imp
 
 [taxonomies]
 tags = ["Ethereum", "Defi", "Uniswap V3", "Twap", "Oracle"]
-
-[extra]
-medium_id = "2aa74a4a97c5"
-medium_url = "https://medium.com/@tienshaoku/a-guide-on-uniswap-v3-twap-oracle-2aa74a4a97c5"
 +++
 *Implementation, code tracing and an explanation for the minor imprecision.*
 
@@ -70,7 +66,7 @@ The TWAP between time (0, 250) is `(760,000 — 0) / (250 — 0) = 3,040
 
 ### - Note: Minor Imprecision
 
-One thing worth noticing in the above code is that Uniswap v3 time-weights the **tick** instead of the **price.** *(Recommend going through* [*Uniswap v3 Features Explained in Depth*](https://medium.com/taipei-ethereum-meetup/uniswap-v3-features-explained-in-depth-178cfe45f223) *if you have no idea what are tick and price.)*
+One thing worth noticing in the above code is that Uniswap v3 time-weights the **tick** instead of the **price.** *(Recommend going through* [*Uniswap v3 Features Explained in Depth*](@/blog/uniswap-v3-features-explained-in-depth/index.md) *if you have no idea what are tick and price.)*
 
 For example, a price of 3000 is equivalent to tick 80067.678794 on Uniswap v3, for`1.0001 ^ 80067.678794 ~= 3000`. However, the `tick` parameter in Uniswap v3 has always been an integer, which always discards numbers behind the decimal point. In this case, it becomes 80067.
 
@@ -160,7 +156,7 @@ That’s it. Getting TWAPs from Uniswap v3 pools is an effortless and joyful exp
 
 Other than the one mentioned already, I have two more articles related to Uniswap v3:
 
-- [Uniswap v3 Maths Explained: Capital Efficiency](https://medium.com/blockchain-development-notes/uniswap-v3-maths-explained-capital-efficiency-86257c44405a)
-- [Charm’s Alpha Vault, the Minimalist Uniswap v3 LP Strategy](https://medium.com/blockchain-development-notes/charms-alpha-vault-the-minimalist-uniswap-v3-lp-strategy-23a059c924b)
+- [Uniswap v3 Maths Explained: Capital Efficiency](@/blog/uniswap-v3-maths-explained-capital-efficiency/index.md)
+- [Charm’s Alpha Vault, the Minimalist Uniswap v3 LP Strategy](@/blog/charms-alpha-vault-the-minimalist-uniswap-v3-lp-strategy/index.md)
 
 Feel free to check them out and leave any feedback down below. Until the next one!

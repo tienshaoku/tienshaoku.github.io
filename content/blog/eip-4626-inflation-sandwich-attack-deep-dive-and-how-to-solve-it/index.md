@@ -5,10 +5,6 @@ description = "TL;DR EIP-4626 tokenised vaults are susceptible to inflation atta
 
 [taxonomies]
 tags = ["Ethereum", "Smart Contracts", "Solidity", "Erc20", "Sandwich Attacks"]
-
-[extra]
-medium_id = "9e3e320cc3f1"
-medium_url = "https://medium.com/@tienshaoku/eip-4626-inflation-sandwich-attack-deep-dive-and-how-to-solve-it-9e3e320cc3f1"
 +++
 ***TL;DR*** *EIP-4626 tokenised vaults are susceptible to inflation attacks if the exchange rate of assets deposited and ERC20 shares minted isn’t handled gracefully. In this article, we dissect the attack and discuss the solutions*
 

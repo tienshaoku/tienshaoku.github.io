@@ -5,10 +5,6 @@ description = "Personally, I enjoy “moderately working overtime”, say 1 hour
 
 [taxonomies]
 tags = ["Crypto", "Culture", "Overwork", "Burnout", "Mental Health"]
-
-[extra]
-medium_id = "d995ceb96957"
-medium_url = "https://medium.com/@tienshaoku/lets-talk-about-overworking-and-burnout-in-crypto-d995ceb96957"
 +++
 *Personally, I enjoy “moderately working overtime”, say 1 hour on a weekday, and probably 5 hours max on a weekend; but I’d try to only “overwork” very occasionally.*
 

@@ -5,10 +5,6 @@ description = "Literally cannot find a better DeFi Analytics site that gives you
 
 [taxonomies]
 tags = ["Defi", "Ethereum", "Blockchain", "Data Analytics", "Parsec Finance"]
-
-[extra]
-medium_id = "e03f29a30ac0"
-medium_url = "https://medium.com/@tienshaoku/parsec-finance-the-one-stop-customizable-defi-analytics-e03f29a30ac0"
 +++
 Literally cannot find a better DeFi Analytics site that gives you this “I’m a pro” feeling 🔥
 

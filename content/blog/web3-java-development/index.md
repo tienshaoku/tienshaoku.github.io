@@ -5,10 +5,6 @@ description = "本篇文章主要目的是分享熟悉 Java 語法就能進行�
 
 [taxonomies]
 tags = ["Blockchain", "Smart Contracts", "區塊鏈", "Web3", "智能合約"]
-
-[extra]
-medium_id = "b3740b4328a3"
-medium_url = "https://medium.com/@tienshaoku/web3-java-%E9%96%8B%E7%99%BC-%E7%94%A8-geth-ganache-%E5%8F%8A-infura-%E6%B8%AC%E8%A9%A6%E5%92%8C-smart-contract-%E4%BA%92%E5%8B%95-b3740b4328a3"
 +++
 *本篇文章主要目的是分享熟悉 Java 語法就能進行的區塊鏈開發，串起以上提到的測試工具，並記錄開發時遇到的各種問題。本文大致流程：contract 撰寫 → 產生 contract 的 Java 檔 → Coding → 三種環境測試 → 討論與結語。*
 

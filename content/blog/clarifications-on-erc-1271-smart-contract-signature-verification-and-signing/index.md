@@ -5,10 +5,6 @@ description = "EOAs sign messages, and then verify signatures with isValidSignat
 
 [taxonomies]
 tags = ["Ethereum", "Smart Contracts", "Erc 1271", "Smart Contract Wallet", "Signature Verification"]
-
-[extra]
-medium_id = "cd5c2fb7ac1b"
-medium_url = "https://medium.com/@tienshaoku/clarifications-on-erc-1271-smart-contract-signature-verification-and-signing-cd5c2fb7ac1b"
 +++
 ### EOAs sign messages, and then verify signatures with isValidSignature() on ERC-1271 compliant smart contracts!
 
@@ -143,7 +139,7 @@ Although most people use EIP and ERC interchangeably, don’t let the common usa
 
 There’s no protocol upgrade involved. Instead, developers follow the standard interface of ERC-1271 to develop contract wallets accordingly.
 
-Funny enough, I also didn’t pay attention to this nuance when writing about [EIP-4626 Inflation Attack](https://tienshaoku.medium.com/eip-4626-inflation-sandwich-attack-deep-dive-and-how-to-solve-it-9e3e320cc3f1) (should be ERC-4626) 🙈
+Funny enough, I also didn’t pay attention to this nuance when writing about [EIP-4626 Inflation Attack](@/blog/eip-4626-inflation-sandwich-attack-deep-dive-and-how-to-solve-it/index.md) (should be ERC-4626) 🙈
 
 ---
 

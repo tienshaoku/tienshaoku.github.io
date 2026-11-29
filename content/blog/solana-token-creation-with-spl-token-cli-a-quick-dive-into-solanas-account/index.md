@@ -5,10 +5,6 @@ description = "And get to the “aha” moment — how Solana’s Account Mo
 
 [taxonomies]
 tags = ["Solana Blockchain", "Solana Network", "Spl Token", "Command Line", "Token"]
-
-[extra]
-medium_id = "68e4888aabe5"
-medium_url = "https://medium.com/@tienshaoku/solana-token-creation-with-spl-token-cli-a-quick-dive-into-solanas-account-model-and-gotchas-68e4888aabe5"
 +++
 *And get to the “aha” moment — how Solana’s Account Model enables parallel computation, from the eyes of an Eth buidler!*
 

@@ -5,10 +5,6 @@ description = "2/(1-(a/b)^(1/2))."
 
 [taxonomies]
 tags = ["Ethereum", "Defi", "Uniswap V3", "Decentralized Exchange", "Capital Efficiency"]
-
-[extra]
-medium_id = "86257c44405a"
-medium_url = "https://medium.com/@tienshaoku/uniswap-v3-maths-explained-capital-efficiency-86257c44405a"
 +++
 *2/(1-(a/b)^(1/2)).*
 
@@ -33,7 +29,7 @@ medium_url = "https://medium.com/@tienshaoku/uniswap-v3-maths-explained-capital-
 
 ## 0. Intro
 
-While I was writing the [previous article on Uniswap v3](https://medium.com/taipei-ethereum-meetup/uniswap-v3-features-explained-in-depth-178cfe45f223), I mentioned the capital efficiency calculator and knew there’s Hayden’s tweet on the equation, but did not pay too much attention to it.
+While I was writing the [previous article on Uniswap v3](@/blog/uniswap-v3-features-explained-in-depth/index.md), I mentioned the capital efficiency calculator and knew there’s Hayden’s tweet on the equation, but did not pay too much attention to it.
 
 The benefit of the capital efficiency of v3 only exists as **LPs of v2 can only provide liquidity throughout the price range (0,∞)**, while **LPs of v3 can customise the range** and thus end up with the same amount of liquidity while using far less capital!
 
@@ -118,7 +114,7 @@ Does the amount `0.000099990001` of X along with the square roots of lower and u
 
 YES.
 
-By the way, if you’re not sure why liquidity provision, in the above case, requires only token X, check out [this article for the basic mechanisms of Uniswap v3](https://medium.com/taipei-ethereum-meetup/uniswap-v3-features-explained-in-depth-178cfe45f223).
+By the way, if you’re not sure why liquidity provision, in the above case, requires only token X, check out [this article for the basic mechanisms of Uniswap v3](@/blog/uniswap-v3-features-explained-in-depth/index.md).
 
 ---
 

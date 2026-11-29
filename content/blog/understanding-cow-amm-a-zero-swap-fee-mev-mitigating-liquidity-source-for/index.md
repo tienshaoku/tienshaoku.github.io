@@ -5,10 +5,6 @@ description = "Surplus replaces fees, turning MEV into LP returns."
 
 [taxonomies]
 tags = ["Ethereum", "Defi", "Cowswap", "Amm", "Mev"]
-
-[extra]
-medium_id = "25f8cb1e8b78"
-medium_url = "https://medium.com/@tienshaoku/understanding-cow-amm-a-zero-swap-fee-mev-mitigating-liquidity-source-for-cowswap-25f8cb1e8b78"
 +++
 ### Surplus replaces fees, turning MEV into LP returns.
 
@@ -110,7 +106,7 @@ While LVR and other types of MEV are big topics worthy of separate discussion, t
 1. Multiple trades must be batched and settled together on the AMM curve.
 2. The AMM curve must move upward/rightward after each batch trade.
 
-If you’re curious about the maths behind these assumptions, I’ve already fallen down that rabbit hole for you. Check out the first episode of this cow series: [*ELI5: What Is FM-AMM, The Theory Behind CoW AMM, and How Is It MEV-Resistant?*](https://medium.com/taipei-ethereum-meetup/eli5-what-is-fm-amm-the-theory-behind-cow-amm-and-how-is-it-mev-resistant-53d1960324c0)
+If you’re curious about the maths behind these assumptions, I’ve already fallen down that rabbit hole for you. Check out the first episode of this cow series: [*ELI5: What Is FM-AMM, The Theory Behind CoW AMM, and How Is It MEV-Resistant?*](@/blog/eli5-what-is-fm-amm-the-theory-behind-cow-amm-and-how-is-it-mev-resistant/index.md)
 
 *\*or MEV-resistant, though “resistance” might imply completely solving MEV, which isn’t necessarily true for CoW AMM’s current implementation.*
 
@@ -137,7 +133,7 @@ The paper explains curve shifting in two ways:
 
 CoW AMM adopts the **maximisation approach**, and we’ll explore the rationale behind this decision soon!
 
-If you’re still hungry for details about these two conditions, you have two options: the [paper](https://arxiv.org/abs/2307.02074) or [my article](https://medium.com/taipei-ethereum-meetup/eli5-what-is-fm-amm-the-theory-behind-cow-amm-and-how-is-it-mev-resistant-53d1960324c0) 😁.
+If you’re still hungry for details about these two conditions, you have two options: the [paper](https://arxiv.org/abs/2307.02074) or [my article](@/blog/eli5-what-is-fm-amm-the-theory-behind-cow-amm-and-how-is-it-mev-resistant/index.md) 😁.
 
 ---
 
@@ -175,7 +171,7 @@ Here’s how a trade works, focusing on CoW AMM-specific logic:
 1. Solvers get trades info from CowSwap’s APIs and propose their solutions. The winning bid is the one that maximises total surplus for all trades in the batch.
 2. The winning solver calls the settlement function of CowSwap `GPv2Settlement.settle()` with the batch trade details.
 3. Settlement begins with `BCoWPool.commit()`, which locks in the order hash for the proposed trade. This ensures only one trade is executed on the CoW AMM per block.
-4. Next, `BCoWPool.isValidSignature()` ([an ERC-1271 function](https://medium.com/taipei-ethereum-meetup/clarifications-on-erc-1271-smart-contract-signature-verification-and-signing-cd5c2fb7ac1b)) and `BCoWPool.verify()` are called to validate the trade against its requirements.
+4. Next, `BCoWPool.isValidSignature()` ([an ERC-1271 function](@/blog/clarifications-on-erc-1271-smart-contract-signature-verification-and-signing/index.md)) and `BCoWPool.verify()` are called to validate the trade against its requirements.
 5. In `BCoWPool.verify()`, `BMath.calcOutGivenIn()` calculates the swap output amount `tokenAmountOut` based on the AMM curve with `swapFee = 0`. This result is compared with the order’s designated amount `order.sellAmount` to ensure the AMM offers at least the expected output.
 6. Finally, both the CoW AMM and the user transfer tokens to the `GPv2Settlement` contract, which then redistributes the exchanged tokens to the respective parties.
 
@@ -241,7 +237,7 @@ Looking at the changes to Balancer’s pool contract `BPool`, the biggest adjust
 
 When you think about it, this integration is udderly simple: by implementing CowSwap-related functions in an existing AMM contract, batching AMM trades, and tracking token balances with `ERC20.balanceOf()`, we’ve created an MEV-mitigating AMM!
 
-This approach works for CFAMMs like Uniswap V1 and V2. However, it’s not applicable to Uniswap V3-like AMMs, because [V3’s range fragmentation prevents adding fees back to the pool](https://medium.com/taipei-ethereum-meetup/eli5-what-is-fm-amm-the-theory-behind-cow-amm-and-how-is-it-mev-resistant-53d1960324c0#44c7), meaning it cannot fulfil the curve-shifting requirement of FM-AMM.
+This approach works for CFAMMs like Uniswap V1 and V2. However, it’s not applicable to Uniswap V3-like AMMs, because [V3’s range fragmentation prevents adding fees back to the pool](@/blog/eli5-what-is-fm-amm-the-theory-behind-cow-amm-and-how-is-it-mev-resistant/index.md), meaning it cannot fulfil the curve-shifting requirement of FM-AMM.
 
 ### - AMM-as-Liquidity-Source
 

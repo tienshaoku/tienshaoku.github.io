@@ -5,10 +5,6 @@ description = "在 🦄 Uniswap v2 到來之前徹底了解 v1 的設計與演�
 
 [taxonomies]
 tags = ["Uniswap", "Decentralized Exchange", "Ethereum", "Defi", "Blockchain"]
-
-[extra]
-medium_id = "dff80b8467a1"
-medium_url = "https://medium.com/@tienshaoku/uniswap-explanation-constant-product-market-maker-model-in-vyper-dff80b8467a1"
 +++
 *徹底了解* 🦄 *Uniswap v1 的設計與演算法！*
 
@@ -37,9 +33,8 @@ medium_url = "https://medium.com/@tienshaoku/uniswap-explanation-constant-produc
 
 暨上一篇開始接觸了 Vyper 後，我找了 [Uniswap](https://uniswap.org/) 的程式碼來更加熟悉 Vyper 的實作方法，順便研究了其演算法，然後就又寫了一篇 xD
 
-> **[類 Python 的合約語言 Vyper 開發入門：與 Solidity 差異、用 Truffle 部署、ERC20 賣幣合約實做](https://medium.com/taipei-ethereum-meetup/introduction-and-development-guide-to-vyper-the-python-like-smart-contract-language-9d7a94fba22c)**\
-> *有鑒於個人近期關注的 Uniswap 及 Curve 皆用 Vyper 實作，索性瀏覽了官方文件並嘗試一些開發工具，希望此文能減少一些讀者初嘗 Vyper 會遇到的麻煩!*\
-> medium.com
+> **[類 Python 的合約語言 Vyper 開發入門：與 Solidity 差異、用 Truffle 部署、ERC20 賣幣合約實做](@/blog/introduction-and-development-guide-to-vyper-the-python-like-smart-contract/index.md)**\
+> *有鑒於個人近期關注的 Uniswap 及 Curve 皆用 Vyper 實作，索性瀏覽了官方文件並嘗試一些開發工具，希望此文能減少一些讀者初嘗 Vyper 會遇到的麻煩!*
 
 Uniswap 是以太坊上非常成功的自動做市商 Automated Market Maker (AMM)。本次我將用的 Uniswap 的程式碼搭配由 [Runtime Verification](https://runtimeverification.com/) 這家審計公司對 Uniswap 所做的[形式化驗證結果](https://github.com/runtimeverification/verified-smart-contracts/tree/master/uniswap)來解釋恆定乘積做市商模型的 Vyper 實作 (2018 審計時 Uniswap 就已經是用 Vyper 而非 Solidity 了)：
 
@@ -221,8 +216,4 @@ module.exports = function(deployer) {
 
 呼，真的累。恆定乘積做市商模型的概念雖然簡單，但解釋起來還是挺複雜的！其實本文並未著墨於審計報告中的主要議題：評估因為**整數除法** (不使用浮點數) 而造成的誤差範圍，因為講起來非常複雜、也不是真的這麼需要知道。不過，恰巧就是這些程式碼的細節有可能讓程式產生預期之外的結果！因此，對於有興趣了解該如何去分析智能合約整數除法的讀者，可以研究一下；而 Uniswap 的程式碼因為是用 Vyper 實作，可讀性非常高、同時也不難，因此也非常值得打開來看看、甚至動手實作自己的版本！
 
-最後，如果本文有任何錯誤，請不吝提出，我會盡快做修正；而如果我的文章有幫助到你，可以看看我的其他文章，歡迎一起交流 :)
-
-> **[田少谷 Shao — Medium](https://medium.com/@tienshaoku)**\
-> *Read writing from 田少谷 Shao on Medium. Master of Computer Science@ NCKU, Taiwan | https://github.com/tienshaoku |…*\
-> medium.com
+最後，如果本文有任何錯誤，請不吝提出，我會盡快做修正，歡迎一起交流 :)

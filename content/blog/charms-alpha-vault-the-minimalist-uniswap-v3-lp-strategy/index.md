@@ -5,10 +5,6 @@ description = "Features and codebase deep dive."
 
 [taxonomies]
 tags = ["Defi", "Ethereum", "Uniswap V3", "Strategy", "Charm Finance"]
-
-[extra]
-medium_id = "23a059c924b"
-medium_url = "https://medium.com/@tienshaoku/charms-alpha-vault-the-minimalist-uniswap-v3-lp-strategy-23a059c924b"
 +++
 *Features and codebase deep dive.*
 
@@ -32,7 +28,7 @@ medium_url = "https://medium.com/@tienshaoku/charms-alpha-vault-the-minimalist-u
 
 ## 0. Intro
 
-As I mentioned in [Uniswap v3 Features Explained in Depth](https://medium.com/taipei-ethereum-meetup/uniswap-v3-features-explained-in-depth-178cfe45f223):
+As I mentioned in [Uniswap v3 Features Explained in Depth](@/blog/uniswap-v3-features-explained-in-depth/index.md):
 
 > LP strategies and the aggregation of NFT of Uniswap v3 liquidity token are becoming the blue ocean for new DeFi startups.
 
@@ -66,7 +62,7 @@ The price of a pair changes constantly, which means the liquidity of a provider 
 
 That of Alpha Vault is extremely simple but effective: when the two assets become imbalanced and cannot put all of them into the pool, the Vault first puts **the max available amounts of the two** into the pool and then **place another range order** **with the surplus one**.
 
-Let’s have an example. *(If the following explanations of price movement and asset exchanging rules are unclear for you, check out* [*this article for the basic mechanisms of Uniswap v3*](https://medium.com/taipei-ethereum-meetup/uniswap-v3-features-explained-in-depth-178cfe45f223) *first.)*
+Let’s have an example. *(If the following explanations of price movement and asset exchanging rules are unclear for you, check out* [*this article for the basic mechanisms of Uniswap v3*](@/blog/uniswap-v3-features-explained-in-depth/index.md) *first.)*
 
 Originally we have assets composed of 50% ETH and 50% USDC. One day later, as the price drops, we get more ETH and less USDC.
 

@@ -41,6 +41,7 @@ feed_icon = true
 long_date_format = "dd MMMM y"
 remote_repository_url = "https://github.com/tienshaoku/tienshaoku.github.io"
 show_remote_source = true
+skin = "lowcontrast_orange"
 
 [extra.giscus]
 enabled_for_all_posts = true

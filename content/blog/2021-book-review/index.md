@@ -5,10 +5,6 @@ description = "藝術創業論、比特幣：過去、現在與未來、複利�
 
 [taxonomies]
 tags = ["書評", "書單", "年度回顧", "複利效應", "習慣養成"]
-
-[extra]
-medium_id = "28fc9e251848"
-medium_url = "https://medium.com/@tienshaoku/2021-%E6%9B%B8%E5%96%AE-28fc9e251848"
 +++
 [藝術創業論](https://www.books.com.tw/products/0010383022)、[比特幣：過去、現在與未來](https://www.books.com.tw/products/0010624049?sloc=main)、[複利效應](https://www.books.com.tw/products/0010814286?sloc=main)、[我，不吃早餐](https://www.books.com.tw/products/0010761417?sloc=main)、[克蘇魯的呼喚](https://www.books.com.tw/products/0010879986)、[下班後1小時的極速學習攻略](https://www.books.com.tw/products/0010865071?sloc=main)、[與其麻木前進，不如勇敢迷失](https://www.books.com.tw/products/0010893410)、[黑暗網路 : 匿名地下社會的第一手臥底調查](https://www.eslite.com/product/1001127112538955)、 [克蘇魯的呼喚](https://www.books.com.tw/products/0010879986)、[為什麼要睡覺](https://www.books.com.tw/products/0010813161)、[微積分之屠龍寶刀](https://www.books.com.tw/products/0010809739?sloc=main)
 

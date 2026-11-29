@@ -5,10 +5,6 @@ description = "永久檔案、異類矽谷：老派矽谷工程師不正經的�
 
 [taxonomies]
 tags = ["書單", "矽谷", "傳記", "社會議題", "書評"]
-
-[extra]
-medium_id = "72b38a36c6a2"
-medium_url = "https://medium.com/@tienshaoku/%E5%A4%B1%E6%A5%AD%E7%84%A1%E6%89%80%E4%BA%8B%E4%BA%8B%E4%B8%89%E5%80%8B%E6%9C%88%E7%9A%84%E9%96%B1%E8%AE%80%E6%B8%85%E5%96%AE-%E7%9F%BD%E8%B0%B7%E6%96%87%E5%8C%96-%E5%82%B3%E8%A8%98-%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96-%E6%BC%AB%E7%95%AB-72b38a36c6a2"
 +++
 ### [永久檔案](https://www.books.com.tw/products/0010833064)、[異類矽谷：老派矽谷工程師不正經的深度田野踏查](https://www.books.com.tw/products/0010917727)、[東京白日夢女](https://www.books.com.tw/products/0010913529)、[盲目的肉食主義：我們愛狗卻吃豬、穿牛皮？](https://www.books.com.tw/products/0010737372)、[學習的王道](https://www.books.com.tw/products/0010861638)、[男言之癮：那些對女人說教的男人](https://www.books.com.tw/products/0010938710)、[獨角獸與牠的產地: 矽谷新創公司歷險記](https://www.eslite.com/product/1001110932605409)、[把時間當作朋友](https://www.books.com.tw/products/0010961274)、[紐約紐約](https://en.wikipedia.org/wiki/New_York_New_York_%28manga%29)、[失智症的我想告訴你們的事](https://www.eslite.com/product/1001176302429850)
 

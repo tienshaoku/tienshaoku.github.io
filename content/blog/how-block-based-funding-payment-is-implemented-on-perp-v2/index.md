@@ -5,10 +5,6 @@ description = "Design mechanisms, math and code all in one!"
 
 [taxonomies]
 tags = ["Ethereum", "Defi", "Perpetual Contracts", "Uniswap V3", "Perpetual Dev"]
-
-[extra]
-medium_id = "20cfd5057384"
-medium_url = "https://medium.com/@tienshaoku/how-block-based-funding-payment-is-implemented-on-perp-v2-20cfd5057384"
 +++
 *Design mechanisms, math and code all in one!*
 
@@ -134,7 +130,7 @@ Thus,
 - for anyone going long or short on [Perp v2](https://app.perp.com/?utm_source=perp_medium&utm_medium=blog_post), what the underlying does is in fact swapping one token for the other in a Uniswap v3 pool.
 - for anyone providing liquidity to a [Perp v2](https://app.perp.com/?utm_source=perp_medium&utm_medium=blog_post) market, what the underlying does is still: supplying tokens/liquidity to a Uniswap v3 pool. There is a special name for liquidity provision on Uniswap v3: range order.
 
-See? **This is the magic power of DeFi Lego**. By plugging our logic into a Uniswap v3 pool, we don’t need to write a single line of the underlying AMM code and can enjoy [the many benefits of Uniswap v3: concentrated liquidity, range orders, etc](https://medium.com/taipei-ethereum-meetup/uniswap-v3-features-explained-in-depth-178cfe45f223).
+See? **This is the magic power of DeFi Lego**. By plugging our logic into a Uniswap v3 pool, we don’t need to write a single line of the underlying AMM code and can enjoy [the many benefits of Uniswap v3: concentrated liquidity, range orders, etc](@/blog/uniswap-v3-features-explained-in-depth/index.md).
 
 What’s more, we can even see the liquidity depth of our markets on Uniswap’s website (thx Uni team a lot 🥰):
 

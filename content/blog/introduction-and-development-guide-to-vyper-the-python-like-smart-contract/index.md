@@ -5,10 +5,6 @@ description = "有鑒於個人近期關注的 Uniswap 及 Curve 皆用 Vyper 實
 
 [taxonomies]
 tags = ["Ethereum", "Vyper", "Smart Contracts", "Truffle", "Blockchain"]
-
-[extra]
-medium_id = "9d7a94fba22c"
-medium_url = "https://medium.com/@tienshaoku/introduction-and-development-guide-to-vyper-the-python-like-smart-contract-language-9d7a94fba22c"
 +++
 有鑒於個人近期關注的 Uniswap 及 Curve 皆用 Vyper 實作，索性瀏覽了官方文件並嘗試一些開發工具，希望此文能減少一些讀者初嘗 Vyper 會遇到的麻煩!
 
@@ -371,8 +367,4 @@ Vyper 主打的兩個特色：可讀性的部分相信看完上面的讀者應�
 
 本文對 Vyper 的介紹及其與 Solidity 的差異只講了個大概，欲知更詳細的介紹還是要麻煩讀者前往官方文件了：<https://vyper.readthedocs.io/en/latest/index.html>
 
-最後，如果本文有任何錯誤，請不吝提出，我會盡快做修正；而如果我的文章有幫助到你，可以看看我的其他文章，歡迎一起交流 :)
-
-> **[田少谷 Shao — Medium](https://medium.com/@tienshaoku)**\
-> *Read writing from 田少谷 Shao on Medium. Master of Computer Science@ NCKU, Taiwan | https://github.com/tienshaoku |…*\
-> medium.com
+最後，如果本文有任何錯誤，請不吝提出，我會盡快做修正，歡迎一起交流 :)

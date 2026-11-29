@@ -5,10 +5,6 @@ description = "Plus a recap of funding designs!"
 
 [taxonomies]
 tags = ["Ethereum", "Defi", "Derivatives", "Perpetual Contracts", "Perpetual Dev"]
-
-[extra]
-medium_id = "35527094635e"
-medium_url = "https://medium.com/@tienshaoku/block-based-funding-payment-on-perp-v2-35527094635e"
 +++
 *Plus a recap of funding designs!*
 

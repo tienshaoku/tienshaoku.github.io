@@ -5,10 +5,6 @@ description = "Trying to solve the negative funding rate issue on UXD Protocol, 
 
 [taxonomies]
 tags = ["Defi", "Solana Network", "Uxd Protocol", "Stablecoin Cryptocurrency", "Hedging"]
-
-[extra]
-medium_id = "84f7e7799740"
-medium_url = "https://medium.com/@tienshaoku/an-improvement-scheme-on-uxd-protocol-84f7e7799740"
 +++
 *Trying to solve the negative funding rate issue on UXD Protocol, but I failed :(*
 

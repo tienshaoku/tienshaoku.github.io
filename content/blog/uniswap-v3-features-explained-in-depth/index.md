@@ -5,10 +5,6 @@ description = "Once again the game-changing DEX 🦄 👑"
 
 [taxonomies]
 tags = ["Ethereum", "Defi", "Uniswap", "Uniswap V3", "Decentralized Exchange"]
-
-[extra]
-medium_id = "178cfe45f223"
-medium_url = "https://medium.com/@tienshaoku/uniswap-v3-features-explained-in-depth-178cfe45f223"
 +++
 *Once again the game-changing DEX* 🦄 👑
 
@@ -36,7 +32,7 @@ The [announcement of Uniswap V3](https://uniswap.org/blog/uniswap-v3/) is no dou
 
 While most have talked about the impact V3 can potentially bring on the market, seldom explain the delicate implementation techniques to realize all those amazing features, such as concentrated liquidity, limit-order-like range orders, etc.
 
-Since I’ve covered Uniswap v1 & v2 (if you happen to know Mandarin, here are [v1](https://medium.com/taipei-ethereum-meetup/uniswap-explanation-constant-product-market-maker-model-in-vyper-dff80b8467a1) & [v2](https://medium.com/taipei-ethereum-meetup/uniswap-v2-implementation-and-combination-with-compound-262ff338efa)), there’s no reason for me to not cover V3 as well!
+Since I’ve covered Uniswap v1 & v2 (if you happen to know Mandarin, here are [v1](@/blog/uniswap-explanation-constant-product-market-maker-model-in-vyper/index.md) & [v2](@/blog/uniswap-v2-implementation-and-combination-with-compound/index.md)), there’s no reason for me to not cover V3 as well!
 
 Thus, this article aims to guide readers through Uniswap V3, based on their [official whitepaper](https://uniswap.org/whitepaper-v3.pdf) and examples made on the announcement page. However, one needs not to be an engineer, as **not many codes are involved**, nor a math major, as **the math involved is definitely taught in your high school**, to fully understand the following content 😊
 

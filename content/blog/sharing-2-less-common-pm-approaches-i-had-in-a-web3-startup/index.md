@@ -5,10 +5,6 @@ description = "Engineers Rotation as PMs, and the Separation of PM and PO (Proje
 
 [taxonomies]
 tags = ["Pm", "Project Management", "Project Manager", "Teamwork", "Software Engineering"]
-
-[extra]
-medium_id = "c65fa245366b"
-medium_url = "https://medium.com/@tienshaoku/sharing-2-less-common-pm-approaches-i-had-in-a-web3-startup-c65fa245366b"
 +++
 ### *Engineers Rotation as PMs,* and the Separation of PM and PO (Project Owner) Roles
 

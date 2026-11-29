@@ -5,10 +5,6 @@ description = "V̶y̶p̶e̶r̶ Solidity coding time!"
 
 [taxonomies]
 tags = ["區塊鏈", "以太坊", "Uniswap", "Solidity", "Defi"]
-
-[extra]
-medium_id = "262ff338efa"
-medium_url = "https://medium.com/@tienshaoku/uniswap-v2-implementation-and-combination-with-compound-262ff338efa"
 +++
 *V̶y̶p̶e̶r̶ Solidity coding time!*
 
@@ -39,9 +35,8 @@ medium_url = "https://medium.com/@tienshaoku/uniswap-v2-implementation-and-combi
 
 暨上一篇解釋了 [Uniswap](https://uniswap.org/) 的演算法後，由於個人有使用 Uniswap v2 的需求，因此整理後寫成本篇，希望能幫助到其他也需要用 Uniswap 的讀者！(不熟 Uniswap 的人也可以參考區塊勢 [許明恩 Astro Hsu](https://medium.com/u/ab44de911a6d) 寫的介紹文：[點我](https://blocktrend.substack.com/p/fd9bf3fa-cbbd-461e-be02-fb1c729b3cd9))
 
-> **[Uniswap 解析：恆定乘積做市商模型 Constant Product Market Maker Model 的 Vyper 實作](https://medium.com/taipei-ethereum-meetup/uniswap-explanation-constant-product-market-maker-model-in-vyper-dff80b8467a1)**\
-> *在 🦄 Uniswap v2 到來之前徹底了解 v1 的設計與演算法！*\
-> medium.com
+> **[Uniswap 解析：恆定乘積做市商模型 Constant Product Market Maker Model 的 Vyper 實作](@/blog/uniswap-explanation-constant-product-market-maker-model-in-vyper/index.md)**\
+> *在 🦄 Uniswap v2 到來之前徹底了解 v1 的設計與演算法！*
 
 本文希望透過實際操作 Uniswap 我個人會用到、我認為大家比較常會用到的功能，來讓不熟悉的讀者快速了解其程式架構(v2 相較 v1 繁複)、熟悉實作方法，無法顧及全部還請見諒。
 
@@ -90,7 +85,7 @@ medium_url = "https://medium.com/@tienshaoku/uniswap-v2-implementation-and-combi
 
 Impermanent loss 在 DeFi 指的是像 Uniswap 這類用演算法的去中心化交易所，如果交易對是兩幣價不相干的虛擬貨幣，例如：穩定幣 (Dai, USDC, etc) 和 Ether，流動性提供者 liquidity provider 會因為幣價的相對波動而比起直接持有兩幣還損失了一筆。
 
-容我舉個例解釋清楚點，可以搭配我上一篇所寫的 [Uniswap 的演算法](https://medium.com/taipei-ethereum-meetup/uniswap-explanation-constant-product-market-maker-model-in-vyper-dff80b8467a1) 來理解：假設一開始 1 Ether 幣價為 100 Dai，只有一流動性提供者 LP 投入了 1 Ether 及 100 Dai (1 \* 100 = 100 = k，k值要維持不變)，總價值為 200 Dai。當 Ether 的幣價來到 200 Dai，眼尖者會發現資金池中的 Ether 價格低、有利可圖，因此會進行套利，例如：拿 33 Dai 約可以換到 0.25 Ether (0.75 \* 133 ≒ 100)，比起市場上要用 50 Dai 才能換到 0.25 Ether，套利者賺到了。此時，流動性提供者若將自己的資金提出，0.75 Ether 和 133 Dai 此時的總價值是 283 Dai，看似比當初的 200 Dai 還多，但其實將兩幣放著不動 1 Ether + 100 Dai 在此時就已經是 300 Dai 的價值了。於是，impermanent loss 就變成了 permanent loss :(
+容我舉個例解釋清楚點，可以搭配我上一篇所寫的 [Uniswap 的演算法](@/blog/uniswap-explanation-constant-product-market-maker-model-in-vyper/index.md) 來理解：假設一開始 1 Ether 幣價為 100 Dai，只有一流動性提供者 LP 投入了 1 Ether 及 100 Dai (1 \* 100 = 100 = k，k值要維持不變)，總價值為 200 Dai。當 Ether 的幣價來到 200 Dai，眼尖者會發現資金池中的 Ether 價格低、有利可圖，因此會進行套利，例如：拿 33 Dai 約可以換到 0.25 Ether (0.75 \* 133 ≒ 100)，比起市場上要用 50 Dai 才能換到 0.25 Ether，套利者賺到了。此時，流動性提供者若將自己的資金提出，0.75 Ether 和 133 Dai 此時的總價值是 283 Dai，看似比當初的 200 Dai 還多，但其實將兩幣放著不動 1 Ether + 100 Dai 在此時就已經是 300 Dai 的價值了。於是，impermanent loss 就變成了 permanent loss :(
 
 ---
 
@@ -209,7 +204,7 @@ function addLiquidity() public payable returns(uint[3] memory) {
 
 ### - 注意事項
 
-使用 addLiquidity() 時需要小心的地方是：除了第一筆注入的資金可以自行決定兩虛擬貨幣的數量，第二筆開始就會[依照其演算法](https://medium.com/taipei-ethereum-meetup/uniswap-explanation-constant-product-market-maker-model-in-vyper-dff80b8467a1)算出兩幣可以投入的各自數量，因此使用者放入的兩幣中可能會有**部分的其中一幣被 Uniswap 返回**。
+使用 addLiquidity() 時需要小心的地方是：除了第一筆注入的資金可以自行決定兩虛擬貨幣的數量，第二筆開始就會[依照其演算法](@/blog/uniswap-explanation-constant-product-market-maker-model-in-vyper/index.md)算出兩幣可以投入的各自數量，因此使用者放入的兩幣中可能會有**部分的其中一幣被 Uniswap 返回**。
 
 上方的程式碼只是為了第一筆流動性所寫，如果不是第一筆的情況就需要用成功注入流動性後的返回值(例如筆者的作法是用一陣列 addLiquidityResult 來存結果)來把沒有成功注入的資金返回給使用者。
 
@@ -225,7 +220,7 @@ function addLiquidity() public payable returns(uint[3] memory) {
 
 1. Ether 換 Dai : 使用 swapExactETHForTokens()，給某數量的 Ether 能換多少 Dai 是多少
 2. Dai 換 Ether : 使用 swapExactTokensForETH()，作法只差在要把 Dai 轉到當前合約，再同意 UniswapV2Router01 可以從當前合約把 Dai 轉走
-3. 兩個做法的第二個參數都是可以自行指定兌換的路徑，此處就直接給 WETH 和 Dai 的地址即可(順序有差)。需要注意的是這個路徑要是**動態陣列 dynamic array**，而這就是 [Vyper 所不支援的功能](https://medium.com/taipei-ethereum-meetup/introduction-and-development-guide-to-vyper-the-python-like-smart-contract-language-9d7a94fba22c)! 動態陣列跟靜態陣列宣告方式的差別我有註解在程式碼中
+3. 兩個做法的第二個參數都是可以自行指定兌換的路徑，此處就直接給 WETH 和 Dai 的地址即可(順序有差)。需要注意的是這個路徑要是**動態陣列 dynamic array**，而這就是 [Vyper 所不支援的功能](@/blog/introduction-and-development-guide-to-vyper-the-python-like-smart-contract/index.md)! 動態陣列跟靜態陣列宣告方式的差別我有註解在程式碼中
 
 ```javascript
 function swapETHToDai() public payable returns(uint[] memory) {
@@ -331,7 +326,7 @@ function redeemFromCompoundAndReturnETH() public returns(uint[] memory){
 
 *1 Dai 價格約為 0.01 ETH*
 
-然而，在測試網上我們沒辦法拿著預言機查到的價格套入演算法來核對，因為測試網上的 Uniswap 沒有啟用**收費機制**，而 [**k 值**](https://medium.com/taipei-ethereum-meetup/uniswap-explanation-constant-product-market-maker-model-in-vyper-dff80b8467a1)要在收費機制啟動時才能被計算，欲知詳情者就麻煩去看官方文件了!
+然而，在測試網上我們沒辦法拿著預言機查到的價格套入演算法來核對，因為測試網上的 Uniswap 沒有啟用**收費機制**，而 [**k 值**](@/blog/uniswap-explanation-constant-product-market-maker-model-in-vyper/index.md)要在收費機制啟動時才能被計算，欲知詳情者就麻煩去看官方文件了!
 
 ---
 
@@ -357,8 +352,4 @@ function redeemFromCompoundAndReturnETH() public returns(uint[] memory){
 
 呼，雖然上述操作及程式碼的撰寫其實還蠻簡單的，但畢竟 Uniswap 的功能不少、我個人也希望能將小細節解釋清楚些，因此長度遠超過預期...有看到結尾處的讀者，辛苦了xD 希望大家現在對於 Uniswap v2 的內容跟實作方法都很清楚了!
 
-最後，如果本文有任何錯誤，請不吝提出，我會盡快做修正；而如果我的文章有幫助到你，可以看看我的其他文章，歡迎一起交流 :)
-
-> **[田少谷 Shao — Medium](https://medium.com/@tienshaoku)**\
-> *Read writing from 田少谷 Shao on Medium. Master of Computer Science@ NCKU, Taiwan | https://github.com/tienshaoku |…*\
-> medium.com
+最後，如果本文有任何錯誤，請不吝提出，我會盡快做修正，歡迎一起交流 :)

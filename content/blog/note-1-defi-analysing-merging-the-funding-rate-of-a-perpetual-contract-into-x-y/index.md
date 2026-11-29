@@ -5,10 +5,6 @@ description = "Explore the pros and cons of merging the funding rate into the co
 
 [taxonomies]
 tags = ["Defi", "Perpetual Contracts", "Perpetual Protocol", "Amm", "Uniswap"]
-
-[extra]
-medium_id = "90bdd301cfbf"
-medium_url = "https://medium.com/@tienshaoku/note-1-defi-analysing-merging-the-funding-rate-of-a-perpetual-contract-into-x-y-k-90bdd301cfbf"
 +++
 Explore the pros and cons of merging the funding rate into the constant product k (of x \* y) on a virtual AMM (vAMM).
 

@@ -5,10 +5,6 @@ description = "Demystifying Arbitrageurs’ profits, LVR, and sandwich attacks: 
 
 [taxonomies]
 tags = ["Ethereum", "Defi", "Cowswap", "Amm", "Mev"]
-
-[extra]
-medium_id = "53d1960324c0"
-medium_url = "https://medium.com/@tienshaoku/eli5-what-is-fm-amm-the-theory-behind-cow-amm-and-how-is-it-mev-resistant-53d1960324c0"
 +++
 ### *Demystifying* [*Arbitrageurs’ profits, LVR, and sandwich attacks: batch trading as an AMM design response*](https://arxiv.org/abs/2307.02074)
 
@@ -86,7 +82,7 @@ This paper introduces a novel AMM mechanism designed to be MEV-resistant. As we 
 
 Before we officially get started, there are two important pieces of background knowledge you’ll need:
 
-- CFAMM: A CFAMM facilitates trades that always happen on the curve `X × Y= K`, where `X` and `Y` represent the amounts of two different tokens, and `K` is a constant. Read more: [Uniswap V3 Features Explained in Depth#1. Uniswap & AMM recap](https://medium.com/taipei-ethereum-meetup/uniswap-v3-features-explained-in-depth-178cfe45f223#2eb2).
+- CFAMM: A CFAMM facilitates trades that always happen on the curve `X × Y= K`, where `X` and `Y` represent the amounts of two different tokens, and `K` is a constant. Read more: [Uniswap V3 Features Explained in Depth#1. Uniswap & AMM recap](@/blog/uniswap-v3-features-explained-in-depth/index.md).
 - MEV: Maximal Extractable Value is the profit that miners or validators can make by arranging transactions in a block to their advantage, such as placing their own transactions ahead of others to get better prices.
 
 Now, let’s go straight into the most crucial question to help understand this paper: how do we define MEV mathematically, specifically on a CFAMM curve?

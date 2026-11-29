@@ -5,10 +5,6 @@ description = "本次 2019 Crosslink 特別準備了各種難度且有獎品的 
 
 [taxonomies]
 tags = ["Solidity", "Crosslink Taiwan", "區塊鏈", "以太坊", "智能合約"]
-
-[extra]
-medium_id = "8b2de7ee9864"
-medium_url = "https://medium.com/@tienshaoku/lets-capture-the-flag-etheruem-ctf-tutorial-%E5%BE%9E%E9%9B%B6%E9%96%8B%E5%A7%8B%E7%A0%B4%E8%A7%A3%E6%99%BA%E8%83%BD%E5%90%88%E7%B4%84%E6%BC%8F%E6%B4%9E-8b2de7ee9864"
 +++
 本次 [2019 Crosslink](https://crosslink.taipei/) 特別準備了**各種難度且有獎品的 CTF\***，希望讓**所有參與者**都能體驗到智能合約 Smart Contracts 的漏洞安全問題。對於想追求挑戰的人，在最短時間內解出最多題就有機會得到冠軍獎品 **HTC Exodus** 區塊鏈手機一支；對於休閒性質參與者，相信這些試題能幫助各位對 **Solidity** 及智能合約有更深入的了解！為了避免這個遊戲只有會寫 code 的人在玩，本文將**引導沒有程式背景的人一起輕鬆入門**！ For English readers, there are screenshots of every step to guide you through :)
 
@@ -325,8 +321,3 @@ contract.authenticate("密碼輸入在此")
 > *台北以太坊社群專欄*\
 > medium.com
 
-如果我的文章有幫助到你，可以看看我的其他文章，歡迎大家一起交流 :)
-
-> **[田少谷 Shao - Medium](https://medium.com/@tienshaoku)**\
-> *Read writing from 田少谷 Shao on Medium. Master of Computer Science@ NCKU, Taiwan | https://github.com/tienshaoku |…*\
-> medium.com

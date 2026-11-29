@@ -5,10 +5,6 @@ description = "少年名叫吉爾伯特、以太奇襲：一位19歲天才，一
 
 [taxonomies]
 tags = ["書單", "書籍推薦", "年度回顧", "以太坊", "休息"]
-
-[extra]
-medium_id = "285a55c3387b"
-medium_url = "https://medium.com/@tienshaoku/2022-%E4%B8%8B%E5%8D%8A%E5%B9%B4%E6%9B%B8%E5%96%AE-285a55c3387b"
 +++
 [少年名叫吉爾伯特](https://www.books.com.tw/products/0010905395)、[以太奇襲：一位19歲天才，一場數位與金融革命](https://www.books.com.tw/products/0010903379)、[雙薪家庭進化論](https://www.books.com.tw/products/0010849692)、[鋼鐵人馬斯克](https://www.books.com.tw/products/E050014314)、[週末改造計畫：讓身心關機2天，打造快樂的365天](https://www.books.com.tw/products/0010914053)、[我們是誰？大數據下的人類行為觀察學](https://www.books.com.tw/products/0010913493)、[酥油](https://www.books.com.tw/products/0010488266)、[週休三日工時革命](https://www.books.com.tw/products/0010914472)、[致未來的男孩們](https://www.books.com.tw/products/0010907642)
 

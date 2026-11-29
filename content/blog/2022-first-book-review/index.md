@@ -5,10 +5,6 @@ description = "深海密碼、大賣空、使女的故事、無瑕的程式碼�
 
 [taxonomies]
 tags = ["書評", "書單", "年度回顧", "金融海嘯", "女性故事"]
-
-[extra]
-medium_id = "c65e2546be46"
-medium_url = "https://medium.com/@tienshaoku/2022-%E4%B8%8A%E5%8D%8A%E5%B9%B4%E6%9B%B8%E5%96%AE-c65e2546be46"
 +++
 [深海密碼](https://www.books.com.tw/products/0010406951)、[大賣空](https://www.eslite.com/product/1001226972478957)、[使女的故事](https://www.books.com.tw/products/0010752948)、[無瑕的程式碼：敏捷軟體開發技巧守則](https://www.books.com.tw/products/0010579897)、[我在世上最困難的行業中，打造事業](https://www.books.com.tw/products/0010827097)、[大債時代](https://www.eslite.com/product/1001143242043879)、[我為什麽告別高盛](https://www.eslite.com/product/1001143242328734)、[當女孩成為貨幣](https://www.books.com.tw/products/0010903633)、[地海巫師](https://www.books.com.tw/products/0010741367)、[我與世界格格不入：成人的亞斯覺醒](https://www.books.com.tw/products/0010799965)、[起床後的黃金1小時](https://www.books.com.tw/products/0010825362)
 
@@ -35,7 +31,7 @@ medium_url = "https://medium.com/@tienshaoku/2022-%E4%B8%8A%E5%8D%8A%E5%B9%B4%E6
 
 ## 0. 前言
 
-上一次的 [2021 書單](https://tienshaoku.medium.com/2021-%E6%9B%B8%E5%96%AE-28fc9e251848?p=28fc9e251848) 是以年為單位，但這半年來實在看了不少書，為避免本篇過長而決定嘗試縮短週期。
+上一次的 [2021 書單](@/blog/2021-book-review/index.md) 是以年為單位，但這半年來實在看了不少書，為避免本篇過長而決定嘗試縮短週期。
 
 相較於上一篇，這次不依照個人推薦程度分段，而是以書籍的種類，因為個人的偏好變得很快…現在回去看那篇，已經不太認同那些推薦的程度了 😅 這次的個人推薦程度只會反應在介紹的內文長度；而分類的依據也沒有很嚴謹，只是需要稍微分段一下。
 

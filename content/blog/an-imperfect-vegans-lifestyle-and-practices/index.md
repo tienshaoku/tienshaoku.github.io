@@ -5,10 +5,6 @@ description = "10% 蛋奶素 90% Vegan、可以吃會被浪費的肉、也可以
 
 [taxonomies]
 tags = ["Vegan", "Freegan", "素食", "生活哲學", "分享"]
-
-[extra]
-medium_id = "f3fdd30bd02b"
-medium_url = "https://medium.com/@tienshaoku/%E4%B8%80%E5%80%8B%E4%B8%8D%E5%AE%8C%E7%BE%8E-vegan-freegan-%E7%9A%84%E9%A3%B2%E9%A3%9F%E8%88%87%E7%94%9F%E6%B4%BB%E5%93%B2%E5%AD%B8-%E6%AD%AA%E7%90%86%E5%88%86%E4%BA%AB-f3fdd30bd02b"
 +++
 *10% 蛋奶素 90% Vegan、可以吃會被浪費的肉、也可以買「二手」皮製品*
 

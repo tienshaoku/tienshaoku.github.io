@@ -5,10 +5,6 @@ description = "No more market-selling positions upon liquidation that can impact
 
 [taxonomies]
 tags = ["Ethereum", "Defi", "Perpetual Contracts", "Perpetual Dev", "Liquidation"]
-
-[extra]
-medium_id = "7cb960524f96"
-medium_url = "https://medium.com/@tienshaoku/perp-v2-liquidation-mechanism-update-7cb960524f96"
 +++
 *No more market-selling positions upon liquidation that can impact the market price!*
 
