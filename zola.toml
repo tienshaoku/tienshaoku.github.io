@@ -1,0 +1,43 @@
+base_url = "https://tienshaoku.github.io"
+title = "Shao's Blog"
+description = "Shao's Blog"
+author = "Shao"
+default_language = "en"
+theme = "tabi"
+
+compile_sass = true
+minify_html = true
+build_search_index = true
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+
+taxonomies = [{ name = "tags", feed = true }]
+
+[search]
+index_format = "elasticlunr_json"
+
+[markdown]
+bottom_footnotes = true
+smart_punctuation = true
+external_links_class = "external"
+github_alerts = true
+
+[markdown.highlighting]
+light_theme = "github-light"
+dark_theme = "github-dark"
+style = "class"
+error_on_missing_language = true
+
+[extra]
+menu = [
+    { name = "blog", url = "blog", trailing_slash = true },
+    { name = "archive", url = "archive", trailing_slash = true },
+    { name = "tags", url = "tags", trailing_slash = true },
+]
+socials = [
+    { name = "github", url = "https://github.com/tienshaoku/", icon = "github" },
+]
+feed_icon = true
+long_date_format = "dd MMMM y"
+remote_repository_url = "https://github.com/tienshaoku/tienshaoku.github.io"
+show_remote_source = true
